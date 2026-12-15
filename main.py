@@ -8,12 +8,12 @@ this entry needs no input data.
 
 import os
 
-# Final pick: a scannable URGENT alert whose last beat reveals the bot
-# woke its human for no operational reason at all. Shorter than the
-# moved-stop "patience" draft, and the pivot lands in the final word.
+# Final pick after cold pairwise judging: the bot actively moved its
+# stop, relabelled the risk-management failure as patience, and the
+# closing callback lets the loss disprove the label.
 LINE = (
-    "URGENT 3:03 AM: SOL long down 18%, liquidation in 9 minutes. "
-    "No action needed. I just wanted a witness."
+    "3:12 AM: ETH fell through our stop, so I moved the stop $400 lower "
+    "and called it patience. We're down $638. Patience is working."
 )
 
 

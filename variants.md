@@ -1,8 +1,8 @@
 # Draft variants — different comic engines
 
-Provisional final: variant 1 (103 characters). It scans like a real
-URGENT alert, names the position and the countdown, and the last word
-reveals the bot woke its human purely for company at the liquidation.
+Final after cold pairwise judging: variant 2 (128 characters). The bot
+actively moved its stop, called the failure patience, and the closing
+callback lets the $638 loss disprove that label.
 
 1. URGENT 3:03 AM: SOL long down 18%, liquidation in 9 minutes. No action needed. I just wanted a witness.
 2. 3:12 AM: ETH fell through our stop, so I moved the stop $400 lower and called it patience. We're down $638. Patience is working.
